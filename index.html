@@ -1,0 +1,191 @@
+<!DOCTYPE html> <!-- Indica al navegador que se utiliza el estándar HTML5 -->
+<html lang="es"> <!-- Define el idioma principal de la página en español -->
+<head>
+  <meta charset="UTF-8" /> <!-- Habilita caracteres especiales como acentos y eñes -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Ajusta la vista en pantallas móviles y de escritorio -->
+  <title>Ritmo y Quema | Entrenamiento y Déficit Calórico</title> <!-- Título visible en la pestaña del navegador -->
+  <link rel="stylesheet" href="css/estilos.min.css" /> <!-- Enlaza la hoja de estilos externa ubicada en /css -->
+</head>
+<body>
+  <!-- Encabezado principal de la aplicación -->
+  <header class="hero">
+    <div class="container hero-grid"> <!-- Contenedor centrado con distribución en columnas -->
+      <div>
+        <span class="badge">App Web Ligera · Salud y Rendimiento</span> <!-- Etiqueta superior descriptiva -->
+        <h1>Ritmo &amp; Quema</h1> <!-- Título principal (&amp; representa el carácter &) -->
+        <p>
+          Conoce los mejores métodos de entrenamiento para ganar resistencia y oxidar grasa,
+          genera tu rutina personalizada por nivel y calcula tu déficit calórico con guía nutricional.
+        </p> <!-- Resumen del propósito de la aplicación -->
+        <div class="hero-actions"> <!-- Contenedor de botones de navegación rápida -->
+          <a href="#generador" class="btn btn-primary">Crear mi plan</a> <!-- Salta a la sección del generador de rutinas -->
+          <a href="#calculadora" class="btn btn-outline">Calcular déficit</a> <!-- Salta a la sección de déficit calórico -->
+        </div>
+      </div>
+      <div class="hero-img-box"> <!-- Contenedor para la imagen optimizada del banner -->
+        <img src="img/banner-fit.jpg" alt="Entrenamiento de resistencia y acondicionamiento físico" /> <!-- Carga la imagen desde /img -->
+      </div>
+    </div>
+  </header>
+
+  <main class="container"> <!-- Cuerpo principal de la página -->
+    <!-- Sección 1: Métodos de entrenamiento -->
+    <section class="section" id="metodos">
+      <h2>Mejores tipos de entrenamiento para resistencia y quema de grasa</h2> <!-- Título de la sección -->
+      <p class="section-sub">
+        Combinar distintos estímulos cardiovasculares y de fuerza maximiza el gasto energético y mejora tu capacidad aeróbica.
+      </p>
+      <div class="cards-grid"> <!-- Rejilla adaptable para las tarjetas -->
+        <article class="card"> <!-- Tarjeta 1: HIIT -->
+          <span class="tag">Alta Intensidad</span>
+          <h3>1. HIIT (Intervalos de Alta Intensidad)</h3>
+          <p>Alterna bloques cortos de esfuerzo máximo (85-95% FC) con recuperaciones activas breves.</p>
+          <ul>
+            <li><strong>Beneficio:</strong> Eleva el consumo de oxígeno post-ejercicio (efecto EPOC).</li>
+            <li><strong>Duración ideal:</strong> 15 a 25 minutos, 2-3 veces por semana.</li>
+          </ul>
+        </article>
+
+        <article class="card"> <!-- Tarjeta 2: Cardio Zona 2 -->
+          <span class="tag">Base Aeróbica</span>
+          <h3>2. Cardio Zona 2 (Ritmo Sostenido)</h3>
+          <p>Trote suave, ciclismo, remo o caminata inclinada manteniendo un ritmo donde aún puedes hablar.</p>
+          <ul>
+            <li><strong>Beneficio:</strong> Mejora la eficiencia mitocondrial y la resistencia de larga duración.</li>
+            <li><strong>Duración ideal:</strong> 35 a 60 minutos, 2-4 veces por semana.</li>
+          </ul>
+        </article>
+
+        <article class="card"> <!-- Tarjeta 3: Circuitos de Fuerza Metabólica -->
+          <span class="tag">Metabólico</span>
+          <h3>3. Circuitos de Fuerza Metabólica</h3>
+          <p>Ejercicios multiarticulares (sentadillas, flexiones, remos, zancadas) encadenados con poco descanso.</p>
+          <ul>
+            <li><strong>Beneficio:</strong> Preserva masa muscular durante el déficit calórico y acelera el gasto diario.</li>
+            <li><strong>Duración ideal:</strong> 30 a 45 minutos, 3 veces por semana.</li>
+          </ul>
+        </article>
+
+        <article class="card"> <!-- Tarjeta 4: Entrenamiento Funcional / Fartlek -->
+          <span class="tag">Híbrido</span>
+          <h3>4. Entrenamiento Funcional / Fartlek</h3>
+          <p>Cambios de ritmo continuos combinando carrera, saltos, core y desplazamientos explosivos.</p>
+          <ul>
+            <li><strong>Beneficio:</strong> Desarrolla resistencia mental, agilidad y tolerancia a la fatiga.</li>
+            <li><strong>Duración ideal:</strong> 25 a 40 minutos, 2 veces por semana.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección 2: Generador de planes personalizados -->
+    <section class="section panel" id="generador">
+      <h2>Generador de Plan de Entrenamiento Personalizado</h2>
+      <p class="section-sub">Selecciona tu nivel actual, objetivo principal y días disponibles por semana.</p>
+
+      <form id="form-plan" class="form-grid"> <!-- Formulario para generar la rutina -->
+        <div class="field">
+          <label for="nivel">Nivel de experiencia</label> <!-- Etiqueta vinculada al selector de nivel -->
+          <select id="nivel" required> <!-- Selector obligatorio de nivel -->
+            <option value="principiante">Principiante (0 a 3 meses entrenando)</option>
+            <option value="medio">Intermedio / Medio (3 a 12 meses)</option>
+            <option value="avanzado">Avanzado (+1 año con buena base)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="enfoque">Objetivo principal</label>
+          <select id="enfoque" required> <!-- Selector obligatorio de enfoque -->
+            <option value="mixto">Resistencia + Quema de grasa (Equilibrado)</option>
+            <option value="grasa">Prioridad Quema de Grasa</option>
+            <option value="resistencia">Prioridad Resistencia Cardiovascular</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="dias">Días disponibles a la semana</label>
+          <select id="dias" required> <!-- Selector de cantidad de días -->
+            <option value="3">3 días / semana</option>
+            <option value="4" selected>4 días / semana</option> <!-- Opción seleccionada por defecto -->
+            <option value="5">5 días / semana</option>
+          </select>
+        </div>
+
+        <div class="field field-btn actions-inline"> <!-- Contenedor de botones de generar y limpiar -->
+          <button type="submit" class="btn btn-primary">Generar rutina</button> <!-- Envía el formulario -->
+          <button type="button" id="btn-limpiar-plan" class="btn btn-outline">Limpiar</button> <!-- Limpia el resultado del plan -->
+        </div>
+      </form>
+
+      <div id="resultado-plan" class="result-box hidden"></div> <!-- Aquí inyecta JavaScript la rutina generada -->
+    </section>
+
+    <!-- Sección 3: Calculadora de déficit calórico y plan nutricional -->
+    <section class="section panel" id="calculadora">
+      <h2>Calculadora de Déficit Calórico y Guía Nutricional</h2>
+      <p class="section-sub">Calcula tu gasto energético diario estimado (TDEE) y obtén un menú orientativo.</p>
+
+      <form id="form-calorias" class="form-grid"> <!-- Formulario de cálculo calórico -->
+        <div class="field">
+          <label for="sexo">Sexo biológico</label>
+          <select id="sexo" required>
+            <option value="hombre">Hombre</option>
+            <option value="mujer">Mujer</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="edad">Edad (años)</label>
+          <input type="number" id="edad" min="15" max="80" value="24" required /> <!-- Campo numérico para edad -->
+        </div>
+
+        <div class="field">
+          <label for="peso">Peso actual (kg)</label>
+          <input type="number" id="peso" min="35" max="220" step="0.1" value="75" required /> <!-- Permite decimales con step="0.1" -->
+        </div>
+
+        <div class="field">
+          <label for="altura">Estatura (cm)</label>
+          <input type="number" id="altura" min="130" max="220" value="172" required /> <!-- Campo numérico para estatura -->
+        </div>
+
+        <div class="field">
+          <label for="actividad">Nivel de actividad semanal</label>
+          <select id="actividad" required> <!-- Factores multiplicadores de actividad física -->
+            <option value="1.375">Ligera (1-3 días de ejercicio)</option>
+            <option value="1.55" selected>Moderada (3-5 días de ejercicio)</option>
+            <option value="1.725">Alta (6-7 días de entrenamiento intenso)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="ritmo-deficit">Tipo de déficit calórico</label>
+          <select id="ritmo-deficit" required> <!-- Reducción calórica diaria deseada -->
+            <option value="300">Suave (-300 kcal/día · Sostenible)</option>
+            <option value="500" selected>Moderado (-500 kcal/día · Recomendado)</option>
+            <option value="650">Intenso (-650 kcal/día · Corto plazo)</option>
+          </select>
+        </div>
+
+        <div class="field field-btn actions-inline"> <!-- Botones para calcular y limpiar -->
+          <button type="submit" class="btn btn-primary">Calcular déficit</button>
+          <button type="button" id="btn-limpiar-calorias" class="btn btn-outline">Limpiar</button>
+        </div>
+      </form>
+
+      <div id="resultado-calorias" class="result-box hidden"></div> <!-- Aquí inyecta JavaScript el cálculo y menú -->
+      <p class="disclaimer">
+        * Aviso: Los cálculos y ejemplos de comidas son estrictamente orientativos y educativos. No sustituyen la asesoría personalizada de un profesional de la nutrición o medicina.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer"> <!-- Pie de página -->
+    <div class="container">
+      <p>Ritmo &amp; Quema · Proyecto Web UVEG · Despliegue de Aplicaciones Web y Móviles</p>
+    </div>
+  </footer>
+
+  <script src="js/app.min.js"></script> <!-- Carga la lógica interactiva al final para asegurar que el DOM exista -->
+</body>
+</html>
